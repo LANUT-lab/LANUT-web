@@ -1,0 +1,31 @@
+name: Publicar lanut.cl
+
+# Cada vez que se fusiona un cambio en main, la carpeta site/ se publica sola.
+on:
+  push:
+    branches: [main]
+    paths: ['site/**']
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar llave SSH
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.DEPLOY_KEY }}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          echo "${{ secrets.DEPLOY_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+      - name: Publicar site/ en el servidor
+        run: |
+          rsync -avz --delete \
+            -e "ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes" \
+            site/ "${{ secrets.DEPLOY_USER_HOST }}:."
+      - name: Verificar
+        run: curl -sS -o /dev/null -w "lanut.cl responde %{http_code} (401 = protegido con contraseña, es normal)\n" https://lanut.cl/ || true

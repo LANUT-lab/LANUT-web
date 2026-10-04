@@ -1,0 +1,12 @@
+# Diseños de referencia (no se publican)
+/mockup/
+/mockup-v2/
+/assets/
+/.claude/
+.DS_Store
+*.key
+*.pem
+.env*
+
+# Herramienta local de Felipe (tiene datos del servidor)
+/deploy.sh

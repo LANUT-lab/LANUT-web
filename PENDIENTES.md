@@ -10,7 +10,7 @@ Sitio en vivo: https://lanut.cl (código en `site/`, publicar con `bash deploy.s
 - [ ] **Quitar la contraseña del sitio cuando esté aprobado** (hoy lanut.cl pide usuario y clave; la vista previa de WhatsApp está exceptuada). Se quita borrando las 3 líneas `auth_basic...`/`X-Robots-Tag` de `/etc/nginx/sites-available/lanut.cl` en el servidor y recargando nginx (pídeselo a Claude). La clave se guarda en `/etc/nginx/.htpasswd-lanut`, no en esta carpeta.
 - [ ] **Crear un blog** (recetas, tips, artículos; ayuda al SEO/GEO)
 - [ ] Conectar el formulario del newsletter (hoy no guarda correos) y el eBook de regalo
-- [ ] Traspaso a Macarena: repo `lanut-web` creado y secretos cargados; falta subir el código (requiere el permiso `workflow` de GitHub), probar la publicación automática e invitar a Macarena (necesita su usuario de GitHub). Guías: `docs/PROMPT-MACARENA.md` y `docs/MIGRAR-A-SU-HOSTING.md` (opcional, Cloudflare Pages)
+- [ ] Traspaso a Macarena: repo privado `lanut-web` (felipedlpd) con código subido y publicación automática probada (OK). Falta invitar a Macarena (necesita su usuario de GitHub) y hacer la primera prueba con ella en su PC. Guías: `docs/PROMPT-MACARENA.md` y `docs/MIGRAR-A-SU-HOSTING.md` (opcional, Cloudflare Pages)
 - [ ] Mejorar el dibujo de la libélula (ilustración más fina)
 
 ## Paso a paso para Macarena (para que ella pueda alimentar la página)

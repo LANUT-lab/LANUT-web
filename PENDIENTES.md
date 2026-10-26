@@ -7,6 +7,7 @@ Sitio en vivo: https://lanut.cl (código en `site/`, publicar con `bash deploy.s
 - [x] Testimonios reales (María F. y usuario anónimo, de Encuadrado) + el de -17 kg
 
 ## Pendientes de Felipe / Claude
+- [ ] **Migración al hosting de Macarena (Paso A)**: seguir `docs/PASO-A-MIGRAR-HOSTING.md`. Felipe debe cambiar los name servers en NIC.cl cuando ella se los pase, y luego limpiar su servidor/Cloudflare.
 - [ ] **Quitar la contraseña del sitio cuando esté aprobado** (hoy lanut.cl pide usuario y clave; la vista previa de WhatsApp está exceptuada). Se quita borrando las 3 líneas `auth_basic...`/`X-Robots-Tag` de `/etc/nginx/sites-available/lanut.cl` en el servidor y recargando nginx (pídeselo a Claude). La clave se guarda en `/etc/nginx/.htpasswd-lanut`, no en esta carpeta.
 - [ ] **Crear un blog** (recetas, tips, artículos; ayuda al SEO/GEO)
 - [ ] Conectar el formulario del newsletter (hoy no guarda correos) y el eBook de regalo

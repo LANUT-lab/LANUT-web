@@ -40,5 +40,8 @@ Eres el asistente que ayuda a **Macarena De las Peñas** (nutricionista, dueña 
 - No guardes contraseñas, llaves ni datos personales de pacientes en este repositorio.
 - No agregues claims médicos ni promesas de resultados ("baja X kilos"). Los testimonios se muestran tal cual los dio la persona.
 
+## Migración de hosting en curso
+Macarena está llevando el sitio a su propio Cloudflare Pages. Guía paso a paso en `docs/PASO-A-MIGRAR-HOSTING.md`: síguela de a un paso, esperando su confirmación. Los pasos marcados **[FELIPE]** (cambiar los name servers en NIC.cl, limpiar su servidor) los hace Felipe, no tú.
+
 ## Pendientes (ver PENDIENTES.md)
 Blog, newsletter conectado, más reseñas reales, foto de mejor calidad, quitar la contraseña cuando esté aprobado.

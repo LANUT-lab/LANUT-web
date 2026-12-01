@@ -282,6 +282,17 @@ footer.site{border-top:0;box-shadow:inset 0 14px 20px -18px var(--sh-d)}
   .ig-card iframe{height:520px}
   .hero .eyebrow,.hero .portrait{display:none}
 }
+
+/* acceso pacientes */
+.navr{display:flex;align-items:center;gap:10px}
+.links{gap:12px}
+.links a.pac{color:var(--sage-deep);font-weight:500}
+.pac-m{display:none;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--surf);color:var(--ink);font-size:14px;font-weight:400;box-shadow:var(--out-s);transition:box-shadow .25s}
+.pac-m:hover{box-shadow:var(--out)}
+.pac-m:active{box-shadow:var(--in-s)}
+.pac-m svg{width:18px;height:18px;flex:none;color:var(--sage-deep)}
+@media(max-width:1100px){.links{display:none}.pac-m{display:inline-flex}}
+@media(max-width:420px){nav{padding-left:20px}.logo{font-size:22px}.pac-m{padding:0;width:44px;justify-content:center}.pac-m span{display:none}}
 </style>
 </head>
 <body>
@@ -320,9 +331,12 @@ footer.site{border-top:0;box-shadow:inset 0 14px 20px -18px var(--sh-d)}
   <nav>
     <a href="#" class="logo">LANUT<i>.</i></a>
     <div class="links">
-      <a href="#sobre-mi">Sobre mí</a><a href="#servicios">Consultas</a><a href="#programas">Programas</a><a href="#instagram">Instagram</a><a href="#faq">Preguntas</a>
+      <a href="#sobre-mi">Sobre mí</a><a href="#servicios">Consultas</a><a href="#programas">Programas</a><a href="#instagram">Instagram</a><a href="#faq">Preguntas</a><a class="pac" href="/paciente/">Soy paciente LANUT</a>
     </div>
-    <a class="btn sm" href="https://encuadrado.com/p/nutricionista-macarena-de-las-penas" target="_blank" rel="noopener">Agendar hora</a>
+    <div class="navr">
+      <a class="pac-m" href="/paciente/" aria-label="Soy paciente LANUT" title="Soy paciente LANUT"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"></circle><path d="M4.5 20c.9-3.7 3.9-5.8 7.5-5.8s6.6 2.1 7.5 5.8"></path></svg><span>Soy paciente</span></a>
+      <a class="btn sm" href="https://encuadrado.com/p/nutricionista-macarena-de-las-penas" target="_blank" rel="noopener">Agendar hora</a>
+    </div>
   </nav>
 </header>
 
@@ -527,7 +541,7 @@ footer.site{border-top:0;box-shadow:inset 0 14px 20px -18px var(--sh-d)}
   <div class="wrap">
     <div class="fgrid">
       <div><div class="logo" style="font-size:34px">LANUT<i>.</i></div><p style="color:var(--muted);margin-top:14px;max-width:24em">Nutrición online con Macarena De las Peñas. Come rico, sin sufrir.</p></div>
-      <div><h4>Explora</h4><a href="#sobre-mi">Sobre mí</a><a href="#servicios">Consultas</a><a href="#programas">Programas</a><a href="#faq">Preguntas</a></div>
+      <div><h4>Explora</h4><a href="#sobre-mi">Sobre mí</a><a href="#servicios">Consultas</a><a href="#programas">Programas</a><a href="#faq">Preguntas</a><a href="/paciente/">Soy paciente LANUT</a></div>
       <div><h4>Conecta</h4><a href="https://www.instagram.com/lanut.cl/" target="_blank" rel="noopener">Instagram @lanut.cl</a><a href="https://wa.me/56942164166" target="_blank" rel="noopener">WhatsApp</a><a href="https://encuadrado.com/p/nutricionista-macarena-de-las-penas" target="_blank" rel="noopener">Agenda en línea</a></div>
     </div>
     <div class="legal"><span>© 2026 LANUT. · Macarena De las Peñas, Nutricionista</span><span>lanut.cl</span></div>

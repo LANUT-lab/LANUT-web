@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi espacio LANUT — Pacientes</title>
+<meta name="description" content="Espacio privado para pacientes de LANUT.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#EDF0EC">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EDF0EC; --paper:#FFFDF9;
+  --sage:#D5E3D8; --sage-deep:#5F7B69;
+  --lav:#E1D9F0; --lav-deep:#7D6FA6;
+  --peach:#F8DFCF;
+  --ink:#2C3831; --soft:#4A5850; --line:rgba(44,56,49,.12);
+  --sh-d:rgba(139,158,146,.42); --sh-l:rgba(255,255,255,.95);
+  --out:9px 9px 22px var(--sh-d),-9px -9px 22px var(--sh-l);
+  --out-s:5px 5px 12px var(--sh-d),-5px -5px 12px var(--sh-l);
+  --in-s:inset 3px 3px 7px var(--sh-d),inset -3px -3px 7px var(--sh-l);
+  --serif:'Fraunces',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px;overflow-x:hidden;min-height:100vh}
+a{color:inherit;text-decoration:none}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.42}
+.b1{width:480px;height:480px;background:var(--lav);top:-120px;right:-140px}
+.b2{width:420px;height:420px;background:var(--sage);bottom:-120px;left:-140px}
+header{position:relative;z-index:2;padding:14px 0 0}
+nav{width:min(1120px,100% - 28px);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 14px 12px 26px;background:var(--bg);border-radius:999px;box-shadow:var(--out)}
+.logo{font-weight:300;font-size:26px;letter-spacing:.14em}
+.logo i{font-style:normal;color:var(--sage-deep)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:14px 26px;border-radius:999px;background:linear-gradient(145deg,#4F6B58,#3F5A49);color:#fff;font-weight:400;font-size:15px;letter-spacing:.02em;border:0;cursor:pointer;font-family:inherit;box-shadow:6px 6px 14px rgba(85,114,96,.45),-5px -5px 12px var(--sh-l);transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{box-shadow:inset 4px 4px 9px rgba(0,0,0,.25),inset -3px -3px 8px rgba(255,255,255,.15);transform:none}
+.btn.ghost{background:var(--bg);color:var(--ink);box-shadow:var(--out-s)}
+.btn.ghost:active{box-shadow:var(--in-s)}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--sage-deep);outline-offset:3px}
+main{position:relative;z-index:2;width:min(760px,100% - 40px);margin-inline:auto;padding:80px 0 90px}
+.eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--sage-deep);font-weight:400;margin-bottom:20px}
+h1,h2{font-family:var(--serif);font-weight:300;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,64px)}
+h1 em,h2 em{font-style:italic;color:var(--sage-deep)}
+h2{font-size:clamp(26px,4vw,34px)}
+.lead{margin-top:20px;font-size:19px;color:var(--soft);max-width:30em}
+.card{margin-top:44px;background:var(--bg);border-radius:32px;padding:40px;box-shadow:var(--out);display:flex;flex-direction:column;gap:16px}
+.chip{align-self:flex-start;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;padding:4px 12px;border-radius:999px;background:var(--lav);color:#4A3F72}
+.card p{color:var(--soft)}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+@media(max-width:560px){
+  .logo{font-size:22px}
+  nav{padding-left:20px}
+  main{padding-top:56px}
+  .card{padding:28px 22px;border-radius:26px}
+  .actions .btn{width:100%}
+}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div></div>
+
+<header>
+  <nav aria-label="Principal">
+    <a href="/" class="logo" aria-label="LANUT, volver al inicio">LANUT<i>.</i></a>
+    <a class="btn ghost" href="/">Volver al inicio</a>
+  </nav>
+</header>
+
+<main>
+  <div class="eyebrow">Pacientes LANUT</div>
+  <h1>Mi espacio <em>LANUT</em></h1>
+  <p class="lead">Tu evolución, tu semana, tus pautas y tu material, en un solo lugar y solo para ti.</p>
+
+  <section class="card" aria-labelledby="prep">
+    <span class="chip">En preparación</span>
+    <h2 id="prep">Tu espacio está por abrir</h2>
+    <p>Cuando esté listo, Maca te enviará una invitación a tu correo. Para entrar usarás tu correo y un código de 6 números que te llegará cada vez.</p>
+    <div class="actions">
+      <a class="btn" href="https://wa.me/56942164166?text=Hola%20Maca%2C%20soy%20paciente%20y%20quiero%20consultar%20por%20mi%20espacio%20LANUT" target="_blank" rel="noopener">Escríbele a Maca</a>
+      <a class="btn ghost" href="/">Volver al inicio</a>
+    </div>
+  </section>
+</main>
+</body>
+</html>
